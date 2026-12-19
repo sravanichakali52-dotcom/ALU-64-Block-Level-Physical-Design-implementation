@@ -38,5 +38,6 @@ This project focuses on block-level physical design implementation of a 64-bit A
 - Timing analysis and optimization.
 
   6. Conclusion
+
 This project helped me understand block-level Physical Design concepts and the importance of timing, placement, routing and power planning in ASIC implementation.
 
